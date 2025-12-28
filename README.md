@@ -1,1 +1,1 @@
-# deadlock-detection-simulator-using-python
+It's a Deadlock Detection Simulator using Python
